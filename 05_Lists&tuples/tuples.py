@@ -1,0 +1,4 @@
+a = (12, 23, 34, 45, 56)
+print(type(a))
+print(a[2])
+print(len(a))

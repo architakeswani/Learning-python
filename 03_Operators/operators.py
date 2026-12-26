@@ -23,3 +23,22 @@ print(e)
 f = a and x 
 print(f)
 print(not(True))
+
+#type casting
+a = 10
+b = 17.65
+print(type(a))
+print(type(b))
+
+x = 9.8
+b = int(x)
+print(type(b))
+
+# input function
+name = input('Enter your name: ')
+print('Hello, ' + name + '!')
+
+a = int(input('Enter a number: '))
+b = int(input('Enter another number: '))
+c = a + b
+print(c)
