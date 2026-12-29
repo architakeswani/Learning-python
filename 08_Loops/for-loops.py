@@ -35,7 +35,7 @@ for i in range(0,10):
 
 # for loop with pass
 for i in range(0,10):
-    pass
+    pass #pass mtlb ki agr mujhe for loop baadm chlana h aur abi while loop chlana h toh pass ko use kr skte h
 i= 0
 while(i<10):
     print(i)

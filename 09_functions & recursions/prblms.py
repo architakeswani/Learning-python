@@ -60,8 +60,7 @@ def ItoC(i):
 i = float(input('Enter your number : '))
 print(f"{i} inches is equal to {ItoC(i)} cms")
 
-# p7 - wap function to remove a given word from a list 
-
+# p7 - wap function to remove a given word from a list and strip it at the same time. 
 
 # p 8 - wap function to print multiplication table of a given no.
 def table(n):
@@ -70,5 +69,3 @@ def table(n):
                   
 n = int(input('Enter a no. : '))
 table(n)
-
-

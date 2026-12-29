@@ -23,6 +23,6 @@ marks_list.append(marks7)
 marks_list.sort()
 print(marks_list)
 
-# ps 5
+# ps 5 - count the number of zeros in a tuple
 a = (7, 0, 8, 0, 0, 9)
 print(a.count(0))

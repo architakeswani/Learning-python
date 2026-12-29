@@ -64,4 +64,9 @@ print(d)
 # ps 7 - if name of 2 friends are same what wi;; happen in the prblm 6 
 # so for eg consider a friend archu the name archu is repeated and the lang is different the 2nd lang will be taken for archu not the 1st one
 
-# ps 8 -
+# ps 8 - if language of 2 friends is same what will happen in the prblm 6
+# so for eg consider a friend archu and the lang is python and another friend krish and the lang is also python so both will be stored in the dictionary as keys are different but values are same
+
+# ps 9 - can we change the items of a set after creating it
+s = {8, 7, 12, 'Harry', [1,2]}
+# No, we cannot change the items of a set after creating it because sets are immutable. However, we can add or remove items from a set.

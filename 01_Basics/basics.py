@@ -1,16 +1,17 @@
 # ps - 1 print twinkle twinkle 
-# print(''' Twinkle, twinkle, little star
-# How I wonder what you are
-# Up above the world so high
-# Like a diamond in the sky
-# Twinkle, twinkle, little star
-# How I wonder what you are
-# Up above the world so high
-# Like a diamond in the sky
-# Twinkle, twinkle, little star
-# How I wonder what you are
-# ''')
+print(''' Twinkle, twinkle, little star
+How I wonder what you are
+Up above the world so high
+Like a diamond in the sky
+Twinkle, twinkle, little star
+How I wonder what you are
+Up above the world so high
+Like a diamond in the sky
+Twinkle, twinkle, little star
+How I wonder what you are
+''')
 
+# ps-3 insatll and import external modules
 from pynput.mouse import Button, Controller
 
 mouse = Controller()

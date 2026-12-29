@@ -26,4 +26,8 @@ def goodDay(name, ending = 'Hellloo'): #here name and ending are arguments
     print(ending)
 
 goodDay('Archu', 'Namaste')
-goodDay('Archi')
+goodDay('Archi') # yaha p maine ending provide nhi 
+# ki lekin phr b print hua with the ending kyuki 
+# upr function mey maine ending argument k sath 
+# default value assign ki h jo waha s use kr skte h
+# when not written while calling the function

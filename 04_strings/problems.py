@@ -24,10 +24,8 @@ print(x.find('  ')) #soln 2 if ans is -1 means no double space is present otherw
 
 # ps 4 - prgrm to replace double space with single space
 x = x.replace('  ', ' ')
-print(x) #soln1 
+print(x) 
 
-
-
-# ps 5 - 
+# ps 5 - prgrm to format letter using escape sequence
 Letter = "Dear Harry, \nThis \"Python course\" is nice. \nThanks!"
 print(Letter)
